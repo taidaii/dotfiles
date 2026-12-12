@@ -93,12 +93,11 @@ vim.lsp.config("lua_ls", {
 })
 vim.lsp.enable("lua_ls")
 -- rust-analyzer
-vim.lsp.config("rust_analyzer", {
-  settings = {
-    ['rust-analyzer'] = {}
-  }
-})
+vim.lsp.config("rust_analyzer", {})
 vim.lsp.enable("rust_analyzer")
+-- clangd
+vim.lsp.config("clangd", {})
+vim.lsp.enable("clangd")
 
 -- LSP keymap and autocommands
 -- :help lsp-attach
